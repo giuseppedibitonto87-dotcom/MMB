@@ -1,6 +1,6 @@
 # Multiscale and Multimodal Biocybernetics — Heart Failure Readmission Risk Stratification
 
-> *Multiscale and Multimodal Biocybernetics — Master's Degree in Biomedical Engineering, Politecnico di Torino, A.A. 2024/25*
+> *Multiscale and Multimodal Biocybernetics — Master's Degree in Biomedical Engineering, Politecnico di Torino, A.A. 2025/26*
 
 ## Project
 
